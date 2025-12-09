@@ -1,0 +1,10 @@
+project_name: 'cifar_adv_test'
+experiments:
+  - 'cifar_adv_test/base/test_run_csv'
+source_dirs:
+  - 'cifar_adv_test'
+output_dir: ../published_cifar_adv_test
+include_configs: true
+include_results: true
+include_workflow: true
+additional_files: []

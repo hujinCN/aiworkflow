@@ -1,0 +1,12 @@
+# Basic configuration for CIFAR-10 adversarial attack experiment
+
+# Model hyperparameters
+batch_size: 64
+learning_rate: 0.001
+epochs: 2
+
+# Adversarial attack parameters
+epsilons: [0, 0.05, 0.1, 0.15, 0.2, 0.25, 0.3]
+
+# Data settings
+data_name: cifar10

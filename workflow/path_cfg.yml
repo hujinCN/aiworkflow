@@ -1,0 +1,3 @@
+dataset_dir: "/mnt/data/dataset"
+# logs_dir: "./logs"
+logs_dir: "./logs/"
